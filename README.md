@@ -15,12 +15,12 @@ An entry for the [make.fun](https://make.fun/bounty/u-clever-harbor-75-wallet-ho
 
 ## Entry
 
-> Wallet, Friday you will approve a stranger for unlimited access; Sunday you will call that stranger a lesson again.
+> Owner, I predict you will chase an airdrop at 3:00am, sign twice, then call the empty wallet a brand strategy.
 
-- **Length:** 115 characters / 115 UTF-8 bytes, 19 words, 1 sentence (gate: 1-140 characters, at most 20 words)
-- **SHA-256:** `eff5c3e0e776be86cd3e1780c99e6254061a77641cd3f00353d147ffe3de5ea5`
+- **Length:** 110 characters / 110 UTF-8 bytes, 20 words, 1 sentence (gate: 1-140 characters, at most 20 words)
+- **SHA-256:** `ee35879cf1276d785d5f65f496260ea02350a26b87f68905639dfb837b5ddd8e`
 
-The horoscope is pure ASCII single-line prose: it leans on the semicolon so the two halves read as one unbroken fortune rather than two separate predictions.
+The horoscope is pure ASCII single-line prose: one unbroken fortune about a 3:00am airdrop chase, signing twice, and then calling the empty wallet a brand strategy.
 
 ## What the Script Does
 
